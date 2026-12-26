@@ -62,4 +62,6 @@ node src/test.mjs    # tjekker spørgsmål, tegninger og beregninger
 
 GitHub Pages viser mappen `docs/`. Ikonerne tegnes med `python src/ikon.py` (kræver Pillow).
 
-Der er ikke valgt en licens endnu.
+## Licens
+
+[MIT](LICENSE). Du må bruge, ændre og dele appen frit, når licensteksten følger med.
